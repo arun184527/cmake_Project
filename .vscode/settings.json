@@ -1,0 +1,7 @@
+{
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.default.compilerPath": "c:/Users/arung/Downloads/w64devkit-x64-2.4.0.7z.exe",
+    "files.associations": {
+        "subtraction.h": "c"
+    }
+}

@@ -1,0 +1,3 @@
+D:/Git_projects/Myproject/build/CMakeFiles/main.dir
+D:/Git_projects/Myproject/build/CMakeFiles/edit_cache.dir
+D:/Git_projects/Myproject/build/CMakeFiles/rebuild_cache.dir
